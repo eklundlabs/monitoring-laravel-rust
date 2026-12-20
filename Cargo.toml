@@ -1,0 +1,21 @@
+[package]
+name = "monitoring-laravel-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Sends what a Laravel Rust application does to Eklund Labs Monitoring"
+license = "MIT"
+repository = "https://github.com/eklundlabs/monitoring-laravel-rust"
+readme = "README.md"
+keywords = ["laravel", "monitoring", "opentelemetry"]
+
+[lib]
+name = "monitoring"
+
+[dependencies]
+laravel-rust = { version = "0.4", default-features = false, features = ["opentelemetry"] }
+opentelemetry = { version = "0.33", default-features = false, features = ["trace"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-opentelemetry = { version = "0.34", default-features = false }
