@@ -12,7 +12,7 @@ connection.
 ## Install
 
 ```sh
-cargo add monitoring-laravel-rust --git https://github.com/eklundlabs/monitoring-laravel-rust
+cargo add monitoring-laravel-rust
 ```
 
 Add the provider in `src/app.rs`:
